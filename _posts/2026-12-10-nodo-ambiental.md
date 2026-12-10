@@ -1,7 +1,7 @@
 ---
 title: "Desarrollo de un nodo para monitorear el ambiente del laboratorio"
 author: Equipo del Laboratorio de Prototipado
-date: 2026-11-04
+date: 2026-12-10
 lang: es
 page_id: nodo-ambiental
 permalink: /tutorial/nodo-ambiental/

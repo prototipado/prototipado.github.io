@@ -1,7 +1,7 @@
 ---
 title: "Developing a Monitoring Node for Laboratory Air Quality"
 author: Prototyping Laboratory Team
-date: 2026-11-04
+date: 2026-12-10
 lang: en
 page_id: nodo-ambiental
 permalink: /tutorial/environmental-node/
