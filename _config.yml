@@ -16,6 +16,7 @@ minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt"
 
 # Site Settings
 locale                   : "es-ES"
+date_format              : "%d/%m/%Y"
 languages                : ["es", "en"]
 default_lang             : "es"
 parallel_localization    : false
@@ -326,6 +327,7 @@ defaults:
     values:
       layout: single
       author_profile: true
+      show_date: true
       read_time: true
       comments: # true
       share: true
