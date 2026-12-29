@@ -136,6 +136,8 @@ En proximas entregas nos vamos a enfocar en probar diferentes modelos y evaluar 
 
 Como en el caso anterior, los archivos necesarios para la implementación de esta segunda versión del generador están disponibles en GitHub, en el [repo del Laboratorio](https://github.com/prototipado/ECG_Phantom).
 
+<!---->
+
 ---
 
 [![Hits](https://hits.sh/prototipado.github.io/desarrollos/generador_ecg_sintetico_1/.svg)](https://hits.sh/prototipado.github.io/desarrollos/generador_ecg_sintetico_1/)
